@@ -231,6 +231,8 @@ window.BeamCalculation = window.BeamCalculation || {};
         return `
             <h3>Valores del esfuerzo cortante V(x)</h3>
 
+            ${window.BeamCalculation.renderForceDiagram(data, "shear")}
+
             ${renderTable(rows)}
 
             <p class="calculation-note">
@@ -276,6 +278,8 @@ window.BeamCalculation = window.BeamCalculation || {};
 
         return `
             <h3>Valores del momento flector M(x)</h3>
+
+            ${window.BeamCalculation.renderForceDiagram(data, "moment")}
 
             ${renderTable(rows)}
 

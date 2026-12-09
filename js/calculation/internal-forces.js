@@ -45,7 +45,7 @@ window.BeamCalculation = window.BeamCalculation || {};
         let shear = reactions.reactionA;
 
         let moment =
-            (reactions.reactionMoment || 0) +
+            -(reactions.reactionMoment || 0) +
             reactions.reactionA * x;
 
         // REACCIÓN DEL APOYO B
